@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume Home</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#ffe6ea;
+}
+
+/* NAVIGATION */
+nav{
+    background:linear-gradient(90deg, #ff4d6d, #ff85a2);
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffe6ea;
+}
+
+/* HERO SECTION */
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(255, 77, 109, 0.6), rgba(255, 133, 162, 0.6)),
+    url('Img/background.jpg');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #fff;
+    margin-bottom:20px;
+    box-shadow:0 0 15px rgba(255,0,80,0.6);
+}
+
+.hero h1{
+    font-size:50px;
+    margin:10px 0;
+    text-shadow:2px 2px 5px rgba(0,0,0,0.4);
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* GALLERY */
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:40px;
+    background:#fff0f3;
+}
+
+.card{
+    width:250px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(255,0,80,0.2);
+    overflow:hidden;
+    text-align:center;
+    border:2px solid #ff4d6d;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card p{
+    padding:10px;
+    color:#d6336c;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About Me</a>
+<a href="dream.html">Dream</a>
+<a href="hobbies.html">Hobbies</a>
+<a href="skills.html">Skills</a>
+<a href="food.html">Foods</a>
+<a href="friends.html">Friends</a>
+<a href="school.html">School</a>
+<a href="coffee.html">Coffee</a>
+<a href="random.html">Random</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+<img src="Img/me.jpg" alt="">
+
+<h1>Allan C. Lucas</h1>
+<p>BSOA Student • Future Fashion Designer • Small Business Owner</p>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+
+<div class="card">
+<img src="Img/school life.jpg">
+<p>Student Life</p>
+</div>
+
+<div class="card">
+<img src="Img/crafting.jpg">
+<p>Crafting Flowers Business</p>
+</div>
+
+<div class="card">
+<img src="Img/future me.jpg">
+<p>Fashion Designer Dream</p>
+</div>
+
+</section>
+
+</body>
+</html>
